@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enroll in Course</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f2f2f2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* Card Container */
+.container{
+    width:420px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+h1{
+    margin:0;
+    font-size:28px;
+}
+
+.subtitle{
+    color:#666;
+    font-size:14px;
+    margin-top:6px;
+    margin-bottom:20px;
+}
+
+/* Course Box */
+.course-box{
+    background:#f5f5f5;
+    padding:15px;
+    border-left:5px solid #f4b400;
+    border-radius:6px;
+    margin-bottom:25px;
+}
+
+.course-title{
+    font-weight:bold;
+}
+
+.instructor{
+    font-size:13px;
+    color:#666;
+}
+
+/* Labels */
+label{
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:1px;
+    color:#444;
+}
+
+/* Inputs */
+input, select{
+    width:100%;
+    padding:12px;
+    margin-top:6px;
+    margin-bottom:18px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:14px;
+}
+
+/* Button */
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    background:black;
+    color:white;
+    font-size:15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#222;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Enroll in Course</h1>
+<p class="subtitle">Join the best instructors and start learning today.</p>
+
+<div class="course-box">
+<div class="course-title">Course: Learn UI Design with Figma</div>
+<div class="instructor">Instructor: Daniele Buffa</div>
+</div>
+
+<label>FULL NAME</label>
+<input type="text" placeholder="Enter your full name">
+
+<label>EMAIL ADDRESS</label>
+<input type="email" placeholder="name@example.com">
+
+<label>SELECT EXPERIENCE LEVEL</label>
+<select>
+<option>Beginner (0 to 100)</option>
+<option>Intermediate (100 to 500)</option>
+<option>Advanced (500+)</option>
+</select>
+
+<button>Proceed to Payment →</button>
+
+</div>
+
+</body>
+</html>
